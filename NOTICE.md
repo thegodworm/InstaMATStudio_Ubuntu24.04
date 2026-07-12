@@ -8,7 +8,7 @@ InstaMaterial GmbH, or InstaLOD GmbH.
 "InstaMAT", "InstaMAT Studio", "InstaLOD", and any associated logos or marks are
 trademarks and/or property of their respective owners. They are used in this
 repository only to describe compatibility with, and to reference, the vendor's
-own product — not to imply endorsement.
+own product not to imply endorsement.
 
 This repository contains **no InstaMAT Studio binaries, no extracted application
 files, and no proprietary code**. It ships only installer scripts and
@@ -20,7 +20,7 @@ RPM is present).
 
 All rights to InstaMAT Studio, its source code, its assets, and its brand are
 reserved to their respective owner. Nothing in this repository grants any
-license to InstaMAT Studio itself — the MIT license in `LICENSE` covers only
+license to InstaMAT Studio itself the MIT license in `LICENSE` covers only
 the installer scripts and documentation authored in this repository.
 
 If the InstaMAT/Abstract Group team ships an official Ubuntu/Debian package or
