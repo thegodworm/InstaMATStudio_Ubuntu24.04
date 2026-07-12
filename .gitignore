@@ -1,0 +1,3 @@
+# Never commit the vendor's proprietary installer or signing key.
+*.rpm
+*RPM-GPG-KEY*.asc
