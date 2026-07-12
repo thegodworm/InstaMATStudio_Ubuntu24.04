@@ -3,7 +3,7 @@
 > **Fan-made / unofficial.** This is not an Abstract Group, InstaMaterial, or
 > InstaLOD product, and is not affiliated with, endorsed by, or sponsored by
 > any of them. "InstaMAT", "InstaMAT Studio", and "InstaLOD" are trademarks of
-> their respective owners. This repo ships **no InstaMAT Studio binaries** —
+> their respective owners. This repo ships **no InstaMAT Studio binaries**
 > only an installer script and documentation. See [NOTICE.md](NOTICE.md).
 
 InstaMAT Studio's official Linux installer only supports Rocky Linux, RHEL,
@@ -19,7 +19,7 @@ Qt6, ICU, TBB, FBX SDK, Pixar USD, and TensorFlow under
 `/opt/InstaMATStudio/lib`, and the main binary's RPATH points at that
 directory relative to itself (`$ORIGIN/lib`). The vendor's `dnf`-based
 installer mainly exists to pull in a handful of *system* libraries (X11, GL,
-OpenSSL, curl, Kerberos, etc.) — and on Ubuntu 24.04 / Pop!_OS 24.04, every
+OpenSSL, curl, Kerberos, etc.) and on Ubuntu 24.04 / Pop!_OS 24.04, every
 one of those was already present and at a compatible or newer version. So the
 RPM can simply be extracted and its files copied into place.
 
@@ -33,11 +33,11 @@ which runs fine under XWayland.
 
 - A legitimate InstaMAT Studio license, and the official Linux installer RPM
   (`InstaMATStudio-<version>.rpm`) downloaded from your InstaMAT License
-  Management account. **This repo does not include it** — `install.sh` will
+  Management account. **This repo does not include it**  `install.sh` will
   refuse to run without it.
 - Ubuntu 24.04 / Pop!_OS 24.04 (what this was built and tested against).
   Other Ubuntu/Debian-family releases will likely work too, since the app
-  bundles almost everything it needs, but haven't been tested — `install.sh`
+  bundles almost everything it needs, but haven't been tested  `install.sh`
   will warn (not block) if it doesn't recognize your distro.
 - `rpm2cpio` and `cpio`. Both are tiny, standalone packages on Ubuntu/Debian
   (they do **not** pull in `rpm`/`dnf`); install with:
@@ -91,14 +91,14 @@ itself, please open an issue with details.
 
 **`ERROR: No .rpm file found alongside this script.`**
 You need to download the official installer RPM from your InstaMAT account
-and place it next to `install.sh` — it isn't included in this repo.
+and place it next to `install.sh` it isn't included in this repo.
 
 **`ERROR: missing required tool(s): rpm2cpio cpio`**
 `sudo apt install rpm2cpio cpio`
 
 **Missing shared library warnings during install**
 This was confirmed dependency-clean on Ubuntu 24.04 / Pop!_OS 24.04. On other
-releases you may need a few extra packages — for example `libxcb-cursor0`,
+releases you may need a few extra packages  for example `libxcb-cursor0`,
 which is the Ubuntu/Debian equivalent of the `xcb-util-cursor` dependency the
 vendor's RHEL installer pulls in from EPEL.
 
@@ -106,7 +106,7 @@ vendor's RHEL installer pulls in from EPEL.
 Log out and back in, or run `update-desktop-database`.
 
 **Running the binary directly (not via `instamat-studio`) crashes on startup**
-Set `QT_QPA_PLATFORM=xcb` before launching — the bundle doesn't ship a Wayland
+Set `QT_QPA_PLATFORM=xcb` before launching  the bundle doesn't ship a Wayland
 Qt plugin. The installed launcher script does this for you.
 
 ## Forwarding to the vendor
